@@ -1,0 +1,11 @@
+{
+  "job_id": "789d1b03-621b-4ca8-ac0e-84e28ad4a6af",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "26a3949a-1689-42dd-9de1-af5d7b6979d8"
+  ],
+  "files": [
+    "res://art/props/dark_torch/3d_26a3949a168942dd9de1af5d_1787015358358.glb"
+  ]
+}

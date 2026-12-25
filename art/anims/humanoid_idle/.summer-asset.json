@@ -1,0 +1,13 @@
+{
+  "job_id": "62fc4c30-bdd0-4439-aa6a-feeb5f52ca65",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "50e89ed2-1880-8c24-9270-ef4bcd53a37d"
+  ],
+  "files": [
+    "res://art/anims/humanoid_idle/character.json",
+    "res://art/anims/humanoid_idle/character.tscn",
+    "res://art/anims/humanoid_idle/rig.glb"
+  ]
+}

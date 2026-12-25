@@ -1,0 +1,11 @@
+{
+  "job_id": "f5372f90-a302-4e5b-8f81-ed0fb976bf30",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "70e39738-4ca1-4aaa-be70-41319cd6f3be"
+  ],
+  "files": [
+    "res://art/props/dead_tree/3d_70e397384ca14aaabe704131_1783601541470.glb"
+  ]
+}

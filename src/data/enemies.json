@@ -1,0 +1,30 @@
+[
+  {
+    "id": "enemy_skeleton_warrior",
+    "name": "Szkielet Wojownik",
+    "maxHp": 420,
+    "damage": 38,
+    "armor": 45,
+    "moveSpeed": 3.4,
+    "aggroRange": 11.0,
+    "attackRange": 2.1,
+    "attackCooldown": 1.4,
+    "xpReward": 65,
+    "goldDropRange": [25, 60],
+    "dropChance": 0.35
+  },
+  {
+    "id": "enemy_shadow_beast",
+    "name": "Bestia Cienia",
+    "maxHp": 680,
+    "damage": 62,
+    "armor": 30,
+    "moveSpeed": 5.1,
+    "aggroRange": 14.0,
+    "attackRange": 2.4,
+    "attackCooldown": 1.1,
+    "xpReward": 110,
+    "goldDropRange": [55, 120],
+    "dropChance": 0.5
+  }
+]

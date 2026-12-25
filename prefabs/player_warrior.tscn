@@ -1,0 +1,69 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/player_controller.gd" id="1_player_script"]
+[ext_resource type="PackedScene" path="res://art/rigged/arena_knight/rig.glb" id="2_knight_rig"]
+[ext_resource type="Shader" path="res://shaders/shield_aegis.gdshader" id="3_shield_shader"]
+[ext_resource type="Shader" path="res://shaders/whirlwind_vortex.gdshader" id="4_whirl_shader"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_player"]
+radius = 0.45
+height = 1.8
+
+[sub_resource type="ShaderMaterial" id="Mat_aegis_shader"]
+render_priority = 0
+shader = ExtResource("3_shield_shader")
+shader_parameter/shield_color = Color(0.96, 0.76, 0.28, 1)
+shader_parameter/pulse_speed = 3.2
+
+[sub_resource type="SphereMesh" id="Mesh_aegis_sphere"]
+radius = 1.25
+height = 2.35
+
+[sub_resource type="ShaderMaterial" id="Mat_whirl_shader"]
+render_priority = 0
+shader = ExtResource("4_whirl_shader")
+shader_parameter/primary_color = Color(0.22, 0.78, 1, 1)
+shader_parameter/hot_color = Color(0.84, 0.97, 1, 1)
+shader_parameter/spin_speed = 10.0
+shader_parameter/opacity = 0.9
+
+[sub_resource type="PlaneMesh" id="Mesh_whirl_disc"]
+size = Vector2(7.6, 7.6)
+
+[node name="Player_Warrior" type="CharacterBody3D"]
+script = ExtResource("1_player_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_player")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="ModelPivot" type="Node3D" parent="VisualRoot"]
+
+[node name="KnightRig" parent="VisualRoot/ModelPivot" instance=ExtResource("2_knight_rig")]
+transform = Transform3D(1.12, 0, 0, 0, 1.12, 0, 0, 0, 1.12, 0, 0, 0)
+
+[node name="HeroRimLight" type="OmniLight3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 1.45, 0.85)
+light_color = Color(1, 0.68, 0.34, 1)
+light_energy = 1.8
+omni_range = 5.0
+
+[node name="HeroArcaneFill" type="OmniLight3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 1.35, -0.7)
+light_color = Color(0.32, 0.7, 1, 1)
+light_energy = 1.25
+omni_range = 4.4
+
+[node name="ShieldAura" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+visible = false
+mesh = SubResource("Mesh_aegis_sphere")
+surface_material_override/0 = SubResource("Mat_aegis_shader")
+
+[node name="WhirlwindRing" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+visible = false
+mesh = SubResource("Mesh_whirl_disc")
+surface_material_override/0 = SubResource("Mat_whirl_shader")

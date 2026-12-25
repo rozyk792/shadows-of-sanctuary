@@ -1,0 +1,46 @@
+[
+  {
+    "id": "skill_whirlwind",
+    "slot": 1,
+    "name": "Wir Ostrzy",
+    "manaCost": 20,
+    "cooldown": 3.5,
+    "damageMultiplier": 1.65,
+    "range": 4.2,
+    "aoeRadius": 4.2,
+    "element": "lightning"
+  },
+  {
+    "id": "skill_shadow_dash",
+    "slot": 2,
+    "name": "Zryw Cienia",
+    "manaCost": 15,
+    "cooldown": 4.0,
+    "damageMultiplier": 0.0,
+    "range": 6.0,
+    "dashDistance": 6.0,
+    "element": "physical"
+  },
+  {
+    "id": "skill_iron_aegis",
+    "slot": 3,
+    "name": "Żelazna Egida",
+    "manaCost": 25,
+    "cooldown": 9.0,
+    "damageMultiplier": 0.0,
+    "range": 0,
+    "buffDuration": 6.0,
+    "damageReduction": 0.45,
+    "element": "physical"
+  },
+  {
+    "id": "skill_arcane_wave",
+    "slot": 4,
+    "name": "Fala Błękitnej Energii",
+    "manaCost": 30,
+    "cooldown": 5.5,
+    "damageMultiplier": 2.1,
+    "range": 9.0,
+    "element": "cold"
+  }
+]

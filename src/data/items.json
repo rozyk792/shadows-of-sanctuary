@@ -1,0 +1,1432 @@
+[
+ {
+  "id": "sword_iron_guard",
+  "name": "Żelazny Miecz Straży",
+  "slot": "mainHand",
+  "weaponType": "sword",
+  "rarity": "common",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_sword.png",
+  "sellPrice": 120,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 24
+   },
+   {
+    "stat": "strength",
+    "value": 6
+   }
+  ]
+ },
+ {
+  "id": "axe_woodcutter_steel",
+  "name": "Stalowy Topór Bojowy",
+  "slot": "mainHand",
+  "weaponType": "axe",
+  "rarity": "common",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_axe.png",
+  "sellPrice": 145,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 28
+   },
+   {
+    "stat": "vitality",
+    "value": 5
+   }
+  ]
+ },
+ {
+  "id": "sword_runic_blade",
+  "name": "Runiczny Miecz Jednoręczny",
+  "slot": "mainHand",
+  "weaponType": "sword",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_greatsword.png",
+  "sellPrice": 460,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 46
+   },
+   {
+    "stat": "strength",
+    "value": 12
+   },
+   {
+    "stat": "critChance",
+    "value": 0.03
+   }
+  ]
+ },
+ {
+  "id": "hammer_bonecrusher",
+  "name": "Młot Pogromcy Kości",
+  "slot": "mainHand",
+  "weaponType": "hammer",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_hammer.png",
+  "sellPrice": 510,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 54
+   },
+   {
+    "stat": "strength",
+    "value": 15
+   },
+   {
+    "stat": "vitality",
+    "value": 10
+   }
+  ]
+ },
+ {
+  "id": "axe_reaver_epic",
+  "name": "Topór Bojowy Rozpruwacza",
+  "slot": "mainHand",
+  "weaponType": "axe",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_axe.png",
+  "sellPrice": 860,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 72
+   },
+   {
+    "stat": "strength",
+    "value": 19
+   },
+   {
+    "stat": "critChance",
+    "value": 0.05
+   }
+  ]
+ },
+ {
+  "id": "greatsword_dusk_epic",
+  "name": "Wielki Miecz Mrocznego Brzasku",
+  "slot": "mainHand",
+  "weaponType": "greatsword",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_greatsword.png",
+  "sellPrice": 910,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 78
+   },
+   {
+    "stat": "strength",
+    "value": 21
+   },
+   {
+    "stat": "dexterity",
+    "value": 12
+   }
+  ]
+ },
+ {
+  "id": "sword_sanctuary_flame",
+  "name": "Ostrze Wiecznego Płomienia",
+  "slot": "mainHand",
+  "weaponType": "greatsword",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_flame_sword.png",
+  "sellPrice": 1450,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 96
+   },
+   {
+    "stat": "strength",
+    "value": 26
+   },
+   {
+    "stat": "critChance",
+    "value": 0.07
+   }
+  ]
+ },
+ {
+  "id": "hammer_abyss_cataclysm",
+  "name": "Kataklizm — Młot Otchłani",
+  "slot": "mainHand",
+  "weaponType": "hammer",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_hammer.png",
+  "sellPrice": 1520,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 108
+   },
+   {
+    "stat": "strength",
+    "value": 30
+   },
+   {
+    "stat": "vitality",
+    "value": 20
+   }
+  ]
+ },
+ {
+  "id": "axe_ancestors_blood",
+  "name": "Krwawy Topór Przodków",
+  "slot": "mainHand",
+  "weaponType": "axe",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_blood_axe.png",
+  "sellPrice": 1480,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 102
+   },
+   {
+    "stat": "strength",
+    "value": 24
+   },
+   {
+    "stat": "lifeSteal",
+    "value": 0.04
+   }
+  ]
+ },
+ {
+  "id": "helm_iron_recruit",
+  "name": "Żelazny Hełm Wartownika",
+  "slot": "helmet",
+  "rarity": "common",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_helmet.png",
+  "sellPrice": 110,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 55
+   },
+   {
+    "stat": "vitality",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "id": "helm_shadow_visor",
+  "name": "Przyłbica Mrocznej Straży",
+  "slot": "helmet",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_helmet_epic.png",
+  "sellPrice": 740,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 118
+   },
+   {
+    "stat": "vitality",
+    "value": 20
+   },
+   {
+    "stat": "maxHp",
+    "value": 120
+   }
+  ]
+ },
+ {
+  "id": "helm_horned_dread",
+  "name": "Rogaty Hełm Otchłani",
+  "slot": "helmet",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_helmet_epic.png",
+  "sellPrice": 1150,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 155
+   },
+   {
+    "stat": "vitality",
+    "value": 28
+   },
+   {
+    "stat": "maxHp",
+    "value": 200
+   }
+  ]
+ },
+ {
+  "id": "chest_iron_bastion",
+  "name": "Napierśnik Mrocznego Bastionu",
+  "slot": "chest",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_chest.png",
+  "sellPrice": 640,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 195
+   },
+   {
+    "stat": "strength",
+    "value": 15
+   }
+  ]
+ },
+ {
+  "id": "chest_obsidian_citadel",
+  "name": "Pancerz Obsydianowej Cytadeli",
+  "slot": "chest",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_chest.png",
+  "sellPrice": 940,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 260
+   },
+   {
+    "stat": "vitality",
+    "value": 24
+   },
+   {
+    "stat": "maxHp",
+    "value": 190
+   }
+  ]
+ },
+ {
+  "id": "chest_sanctuary_sovereign",
+  "name": "Zbroja Suwerena Sanktuarium",
+  "slot": "chest",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_chest.png",
+  "sellPrice": 1420,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 340
+   },
+   {
+    "stat": "strength",
+    "value": 25
+   },
+   {
+    "stat": "vitality",
+    "value": 30
+   },
+   {
+    "stat": "maxHp",
+    "value": 280
+   }
+  ]
+ },
+ {
+  "id": "shoulders_iron_spikes",
+  "name": "Kolczaste Naramienniki Żelaza",
+  "slot": "shoulders",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_shoulders.png",
+  "sellPrice": 480,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 110
+   },
+   {
+    "stat": "strength",
+    "value": 14
+   }
+  ]
+ },
+ {
+  "id": "shoulders_crypt_warden",
+  "name": "Naramienniki Strażnika Krypty",
+  "slot": "shoulders",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_shoulders.png",
+  "sellPrice": 790,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 165
+   },
+   {
+    "stat": "strength",
+    "value": 20
+   },
+   {
+    "stat": "vitality",
+    "value": 16
+   }
+  ]
+ },
+ {
+  "id": "gloves_steel_fists",
+  "name": "Stalowe Rękawice Wojownika",
+  "slot": "gloves",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_gloves.png",
+  "sellPrice": 440,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 85
+   },
+   {
+    "stat": "dexterity",
+    "value": 14
+   },
+   {
+    "stat": "critChance",
+    "value": 0.04
+   }
+  ]
+ },
+ {
+  "id": "gloves_storm_grasp",
+  "name": "Rękawice Uścisku Burzy",
+  "slot": "gloves",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_gloves_plate.png",
+  "sellPrice": 820,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 130
+   },
+   {
+    "stat": "attackSpeed",
+    "value": 0.1
+   },
+   {
+    "stat": "critChance",
+    "value": 0.06
+   }
+  ]
+ },
+ {
+  "id": "boots_grave_walker",
+  "name": "Nagolenniki Wędrowca Cieni",
+  "slot": "boots",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_boots.png",
+  "sellPrice": 450,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 98
+   },
+   {
+    "stat": "dexterity",
+    "value": 16
+   },
+   {
+    "stat": "vitality",
+    "value": 12
+   }
+  ]
+ },
+ {
+  "id": "boots_abyss_greaves",
+  "name": "Nagolenniki Otchłani",
+  "slot": "boots",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_boots_plate.png",
+  "sellPrice": 1120,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 175
+   },
+   {
+    "stat": "dexterity",
+    "value": 24
+   },
+   {
+    "stat": "vitality",
+    "value": 22
+   }
+  ]
+ },
+ {
+  "id": "shield_runed_bulwark",
+  "name": "Runiczna Pawęż Strażnika",
+  "slot": "offHand",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_shield.png",
+  "sellPrice": 520,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 160
+   },
+   {
+    "stat": "vitality",
+    "value": 18
+   }
+  ]
+ },
+ {
+  "id": "shield_aegis_sanctuary",
+  "name": "Tarcza Niezłomnej Egidy",
+  "slot": "offHand",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_shield_epic.png",
+  "sellPrice": 1350,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 285
+   },
+   {
+    "stat": "vitality",
+    "value": 26
+   },
+   {
+    "stat": "maxHp",
+    "value": 240
+   }
+  ]
+ },
+ {
+  "id": "amulet_blue_ember",
+  "name": "Amulet Błękitnego Żaru",
+  "slot": "amulet",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/acc_amulet.png",
+  "sellPrice": 780,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 28
+   },
+   {
+    "stat": "maxMana",
+    "value": 45
+   },
+   {
+    "stat": "critChance",
+    "value": 0.05
+   }
+  ]
+ },
+ {
+  "id": "ring_blood_oath",
+  "name": "Pierścień Krwawej Przysięgi",
+  "slot": "ring1",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/acc_ring_rare.png",
+  "sellPrice": 490,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 18
+   },
+   {
+    "stat": "lifeSteal",
+    "value": 0.03
+   }
+  ]
+ },
+ {
+  "id": "ring_sanctuary_signet",
+  "name": "Sygnet Sanktuarium",
+  "slot": "ring2",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/acc_ring_epic.png",
+  "sellPrice": 760,
+  "modifiers": [
+   {
+    "stat": "strength",
+    "value": 16
+   },
+   {
+    "stat": "critChance",
+    "value": 0.05
+   },
+   {
+    "stat": "maxMana",
+    "value": 30
+   }
+  ]
+ },
+ {
+  "id": "rune_flame_1",
+  "name": "Runa Płomieni I",
+  "slot": "rune",
+  "runeType": "flame",
+  "runeBaseName": "Runa Płomieni",
+  "runeTier": 1,
+  "element": "fire",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/rune_flame.png",
+  "sellPrice": 220,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 24
+   }
+  ]
+ },
+ {
+  "id": "rune_frost_1",
+  "name": "Runa Mrozu I",
+  "slot": "rune",
+  "runeType": "frost",
+  "runeBaseName": "Runa Mrozu",
+  "runeTier": 1,
+  "element": "cold",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/rune_frost.png",
+  "sellPrice": 220,
+  "modifiers": [
+   {
+    "stat": "critChance",
+    "value": 0.06
+   },
+   {
+    "stat": "slowChance",
+    "value": 0.28
+   }
+  ]
+ },
+ {
+  "id": "rune_iron_1",
+  "name": "Runa Żelaza I",
+  "slot": "rune",
+  "runeType": "iron",
+  "runeBaseName": "Runa Żelaza",
+  "runeTier": 1,
+  "element": "iron",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/rune_iron.png",
+  "sellPrice": 220,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 95
+   },
+   {
+    "stat": "maxHp",
+    "value": 150
+   }
+  ]
+ },
+ {
+  "id": "rune_lightning_1",
+  "name": "Runa Błyskawic I",
+  "slot": "rune",
+  "runeType": "lightning",
+  "runeBaseName": "Runa Błyskawic",
+  "runeTier": 1,
+  "element": "lightning",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/rune_lightning.png",
+  "sellPrice": 320,
+  "modifiers": [
+   {
+    "stat": "attackSpeed",
+    "value": 0.14
+   },
+   {
+    "stat": "damage",
+    "value": 14
+   }
+  ]
+ },
+ {
+  "id": "rune_vampirism_1",
+  "name": "Runa Wampiryzmu I",
+  "slot": "rune",
+  "runeType": "vampirism",
+  "runeBaseName": "Runa Wampiryzmu",
+  "runeTier": 1,
+  "element": "blood",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/rune_vampirism.png",
+  "sellPrice": 340,
+  "modifiers": [
+   {
+    "stat": "lifeSteal",
+    "value": 0.06
+   },
+   {
+    "stat": "damage",
+    "value": 12
+   }
+  ]
+ },
+ {
+  "id": "potion_health_greater",
+  "name": "Większa Mikstura Życia",
+  "slot": "consumable",
+  "rarity": "common",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/potion_health.png",
+  "sellPrice": 45,
+  "modifiers": [],
+  "healAmount": 350
+ },
+ {
+  "id": "sword_shadowfang",
+  "name": "Kieł Cienia",
+  "slot": "mainHand",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_sword.png",
+  "sellPrice": 480,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 48
+   },
+   {
+    "stat": "dexterity",
+    "value": 14
+   },
+   {
+    "stat": "critChance",
+    "value": 0.04
+   }
+  ],
+  "weaponType": "sword"
+ },
+ {
+  "id": "sword_emberbrand",
+  "name": "Żarzące Piętno",
+  "slot": "mainHand",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_flame_sword.png",
+  "sellPrice": 500,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 50
+   },
+   {
+    "stat": "strength",
+    "value": 13
+   }
+  ],
+  "weaponType": "sword"
+ },
+ {
+  "id": "greatsword_frostedge",
+  "name": "Mroźne Ostrze",
+  "slot": "mainHand",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_greatsword.png",
+  "sellPrice": 540,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 56
+   },
+   {
+    "stat": "vitality",
+    "value": 12
+   }
+  ],
+  "weaponType": "greatsword"
+ },
+ {
+  "id": "hammer_iron_oath",
+  "name": "Żelazna Przysięga",
+  "slot": "mainHand",
+  "rarity": "common",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_hammer.png",
+  "sellPrice": 160,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 32
+   },
+   {
+    "stat": "vitality",
+    "value": 7
+   }
+  ],
+  "weaponType": "hammer"
+ },
+ {
+  "id": "sword_frostbite",
+  "name": "Odmrożenie",
+  "slot": "mainHand",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_sword.png",
+  "sellPrice": 880,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 74
+   },
+   {
+    "stat": "dexterity",
+    "value": 18
+   },
+   {
+    "stat": "critChance",
+    "value": 0.05
+   }
+  ],
+  "weaponType": "sword"
+ },
+ {
+  "id": "hammer_gravewarden",
+  "name": "Młot Strażnika Grobów",
+  "slot": "mainHand",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_hammer.png",
+  "sellPrice": 920,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 82
+   },
+   {
+    "stat": "vitality",
+    "value": 22
+   },
+   {
+    "stat": "maxHp",
+    "value": 140
+   }
+  ],
+  "weaponType": "hammer"
+ },
+ {
+  "id": "greatsword_bloodmoon",
+  "name": "Wielki Miecz Krwawego Księżyca",
+  "slot": "mainHand",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_blood_axe.png",
+  "sellPrice": 1550,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 104
+   },
+   {
+    "stat": "strength",
+    "value": 27
+   },
+   {
+    "stat": "lifeSteal",
+    "value": 0.05
+   }
+  ],
+  "weaponType": "greatsword"
+ },
+ {
+  "id": "axe_stormcaller",
+  "name": "Topór Przywoływacza Burzy",
+  "slot": "mainHand",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_axe.png",
+  "sellPrice": 1500,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 100
+   },
+   {
+    "stat": "dexterity",
+    "value": 24
+   },
+   {
+    "stat": "attackSpeed",
+    "value": 0.12
+   }
+  ],
+  "weaponType": "axe"
+ },
+ {
+  "id": "chest_shadowweave",
+  "name": "Pancerz Cienistego Splotu",
+  "slot": "chest",
+  "rarity": "common",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_chest_common.png",
+  "sellPrice": 260,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 120
+   },
+   {
+    "stat": "dexterity",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "id": "chest_emberknight",
+  "name": "Zbroja Żarzącego Rycerza",
+  "slot": "chest",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_chest.png",
+  "sellPrice": 660,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 205
+   },
+   {
+    "stat": "strength",
+    "value": 16
+   }
+  ]
+ },
+ {
+  "id": "chest_frostwarden",
+  "name": "Zbroja Mroźnego Strażnika",
+  "slot": "chest",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_chest.png",
+  "sellPrice": 960,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 268
+   },
+   {
+    "stat": "vitality",
+    "value": 25
+   },
+   {
+    "stat": "maxHp",
+    "value": 200
+   }
+  ]
+ },
+ {
+  "id": "chest_bloodlord",
+  "name": "Zbroja Krwawego Władcy",
+  "slot": "chest",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_chest.png",
+  "sellPrice": 1460,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 348
+   },
+   {
+    "stat": "strength",
+    "value": 26
+   },
+   {
+    "stat": "lifeSteal",
+    "value": 0.03
+   }
+  ]
+ },
+ {
+  "id": "helm_frostcrown",
+  "name": "Mroźna Korona",
+  "slot": "helmet",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_helmet_epic.png",
+  "sellPrice": 760,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 122
+   },
+   {
+    "stat": "vitality",
+    "value": 21
+   },
+   {
+    "stat": "maxHp",
+    "value": 130
+   }
+  ]
+ },
+ {
+  "id": "helm_bloodhorn",
+  "name": "Krwawy Róg",
+  "slot": "helmet",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_helmet_epic.png",
+  "sellPrice": 1180,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 160
+   },
+   {
+    "stat": "strength",
+    "value": 22
+   },
+   {
+    "stat": "maxHp",
+    "value": 210
+   }
+  ]
+ },
+ {
+  "id": "shoulders_emberguard",
+  "name": "Żarzące Naramienniki",
+  "slot": "shoulders",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_shoulders.png",
+  "sellPrice": 500,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 115
+   },
+   {
+    "stat": "strength",
+    "value": 15
+   }
+  ]
+ },
+ {
+  "id": "shoulders_stormplate",
+  "name": "Naramienniki Burzy",
+  "slot": "shoulders",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_shoulders.png",
+  "sellPrice": 810,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 170
+   },
+   {
+    "stat": "dexterity",
+    "value": 18
+   },
+   {
+    "stat": "attackSpeed",
+    "value": 0.06
+   }
+  ]
+ },
+ {
+  "id": "gloves_shadowgrip",
+  "name": "Rękawice Cienistego Chwytu",
+  "slot": "gloves",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_gloves.png",
+  "sellPrice": 460,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 88
+   },
+   {
+    "stat": "dexterity",
+    "value": 16
+   },
+   {
+    "stat": "critChance",
+    "value": 0.04
+   }
+  ]
+ },
+ {
+  "id": "boots_froststep",
+  "name": "Mroźne Nagolenniki",
+  "slot": "boots",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_boots_plate.png",
+  "sellPrice": 840,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 138
+   },
+   {
+    "stat": "dexterity",
+    "value": 22
+   },
+   {
+    "stat": "vitality",
+    "value": 16
+   }
+  ]
+ },
+ {
+  "id": "shield_frostmirror",
+  "name": "Mroźne Zwierciadło",
+  "slot": "offHand",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_shield.png",
+  "sellPrice": 540,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 165
+   },
+   {
+    "stat": "vitality",
+    "value": 19
+   }
+  ]
+ },
+ {
+  "id": "shield_emberwall",
+  "name": "Żarzący Mur",
+  "slot": "offHand",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_shield_epic.png",
+  "sellPrice": 900,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 225
+   },
+   {
+    "stat": "vitality",
+    "value": 24
+   },
+   {
+    "stat": "maxHp",
+    "value": 160
+   }
+  ]
+ },
+ {
+  "id": "sword_frostheart",
+  "name": "Ostrze Mroźnego Serca",
+  "slot": "mainHand",
+  "weaponType": "sword",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_sword.png",
+  "sellPrice": 980,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 84
+   },
+   {
+    "stat": "strength",
+    "value": 20
+   },
+   {
+    "stat": "critChance",
+    "value": 0.05
+   }
+  ]
+ },
+ {
+  "id": "greatsword_sanctuary_dawn",
+  "name": "Wielki Miecz Świtu Sanktuarium",
+  "slot": "mainHand",
+  "weaponType": "greatsword",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_flame_sword.png",
+  "sellPrice": 1680,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 112
+   },
+   {
+    "stat": "strength",
+    "value": 28
+   },
+   {
+    "stat": "vitality",
+    "value": 14
+   },
+   {
+    "stat": "critChance",
+    "value": 0.06
+   }
+  ]
+ },
+ {
+  "id": "axe_glacier_reaver",
+  "name": "Topór Lodowcowego Rozpruwacza",
+  "slot": "mainHand",
+  "weaponType": "axe",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_axe.png",
+  "sellPrice": 1020,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 88
+   },
+   {
+    "stat": "strength",
+    "value": 22
+   },
+   {
+    "stat": "lifeSteal",
+    "value": 0.03
+   }
+  ]
+ },
+ {
+  "id": "hammer_frozen_bell",
+  "name": "Młot Zamarzniętego Dzwonu",
+  "slot": "mainHand",
+  "weaponType": "hammer",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_hammer.png",
+  "sellPrice": 560,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 62
+   },
+   {
+    "stat": "strength",
+    "value": 16
+   },
+   {
+    "stat": "vitality",
+    "value": 12
+   }
+  ]
+ },
+ {
+  "id": "sword_night_oath",
+  "name": "Miecz Nocnej Przysięgi",
+  "slot": "mainHand",
+  "weaponType": "sword",
+  "rarity": "rare",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/weapon_sword.png",
+  "sellPrice": 520,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 52
+   },
+   {
+    "stat": "strength",
+    "value": 12
+   },
+   {
+    "stat": "critChance",
+    "value": 0.04
+   }
+  ]
+ },
+ {
+  "id": "chest_frostheart",
+  "name": "Zbroja Mroźnego Serca",
+  "slot": "chest",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_chest.png",
+  "sellPrice": 1500,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 355
+   },
+   {
+    "stat": "vitality",
+    "value": 30
+   },
+   {
+    "stat": "maxHp",
+    "value": 300
+   }
+  ]
+ },
+ {
+  "id": "helm_glacier_crown",
+  "name": "Korona Lodowca",
+  "slot": "helmet",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_helmet_epic.png",
+  "sellPrice": 800,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 128
+   },
+   {
+    "stat": "vitality",
+    "value": 22
+   },
+   {
+    "stat": "maxHp",
+    "value": 150
+   }
+  ]
+ },
+ {
+  "id": "shoulders_frostheart",
+  "name": "Naramienniki Mroźnego Serca",
+  "slot": "shoulders",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_shoulders.png",
+  "sellPrice": 850,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 178
+   },
+   {
+    "stat": "strength",
+    "value": 21
+   },
+   {
+    "stat": "vitality",
+    "value": 18
+   }
+  ]
+ },
+ {
+  "id": "gloves_glacier_grip",
+  "name": "Rękawice Lodowcowego Chwytu",
+  "slot": "gloves",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_gloves_plate.png",
+  "sellPrice": 860,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 136
+   },
+   {
+    "stat": "dexterity",
+    "value": 20
+   },
+   {
+    "stat": "critChance",
+    "value": 0.06
+   }
+  ]
+ },
+ {
+  "id": "boots_sanctuary_dawn",
+  "name": "Nagolenniki Świtu Sanktuarium",
+  "slot": "boots",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_boots_plate.png",
+  "sellPrice": 1180,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 184
+   },
+   {
+    "stat": "dexterity",
+    "value": 25
+   },
+   {
+    "stat": "vitality",
+    "value": 24
+   }
+  ]
+ },
+ {
+  "id": "shield_frozen_heart",
+  "name": "Tarcza Mroźnego Serca",
+  "slot": "offHand",
+  "rarity": "epic",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/armor_shield_epic.png",
+  "sellPrice": 940,
+  "modifiers": [
+   {
+    "stat": "armor",
+    "value": 235
+   },
+   {
+    "stat": "vitality",
+    "value": 25
+   },
+   {
+    "stat": "maxHp",
+    "value": 180
+   }
+  ]
+ },
+ {
+  "id": "amulet_frozen_heart",
+  "name": "Amulet Mroźnego Serca",
+  "slot": "amulet",
+  "rarity": "legendary",
+  "requiredLevel": 1,
+  "icon": "res://art/icons/acc_amulet.png",
+  "sellPrice": 1240,
+  "modifiers": [
+   {
+    "stat": "damage",
+    "value": 36
+   },
+   {
+    "stat": "maxMana",
+    "value": 55
+   },
+   {
+    "stat": "critChance",
+    "value": 0.06
+   }
+  ]
+ }
+]

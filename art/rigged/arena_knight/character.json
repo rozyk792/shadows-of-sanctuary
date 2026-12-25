@@ -1,0 +1,106 @@
+{
+  "id": "character-5679c45f-c527-42e2-a962-dcb4ea203b9b",
+  "rig": {
+    "path": "res://art/rigged/arena_knight/rig.glb",
+    "assetId": "5679c45f-c527-42e2-a962-dcb4ea203b9b",
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1789501304/summer_3d/character_5679c45f-c527-42e2-a962-dcb4ea203b9b_runtime_1789501302899_3ms3mncg.glb",
+    "sourceFileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1789501291/summer_3d/rig_image-to-3d-6gx071-animation-batch_1789501289873_p8j5wqxl.glb",
+    "artifactFingerprint": "publicId:summer_3d/character_5679c45f-c527-42e2-a962-dcb4ea203b9b_runtime_1789501302899_3ms3mncg.glb"
+  },
+  "status": "ready",
+  "version": 2,
+  "provider": {
+    "mode": "managed",
+    "name": "fal",
+    "rigTaskId": "01a0a693-bd69-766f-b29f-cb026b073d87"
+  },
+  "animations": [
+    {
+      "id": "animation-5679c45f-c527-42e2-a962-dcb4ea203b9b-11",
+      "loop": true,
+      "name": "Idle",
+      "path": "res://art/rigged/arena_knight/rig.glb",
+      "assetId": "fb1d3c39-a623-4bc5-9ac3-d3cd75bbd0c3",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1789501296/summer_animations/animation_image-to-3d-6gx071-11_1789501294786_fyr367y3.glb",
+      "actionId": 11,
+      "description": "Idle animation for Arena Knight.",
+      "semanticRole": "idle",
+      "artifactFingerprint": "assetId:fb1d3c39-a623-4bc5-9ac3-d3cd75bbd0c3"
+    },
+    {
+      "id": "animation-5679c45f-c527-42e2-a962-dcb4ea203b9b-15",
+      "loop": true,
+      "name": "Run",
+      "path": "res://art/rigged/arena_knight/rig.glb",
+      "assetId": "f1c4597c-532f-4107-8b38-74ea516e2f5b",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1789501296/summer_animations/animation_image-to-3d-6gx071-15_1789501294825_h7wd5f8b.glb",
+      "actionId": 15,
+      "description": "Run animation for Arena Knight.",
+      "semanticRole": "run",
+      "artifactFingerprint": "assetId:f1c4597c-532f-4107-8b38-74ea516e2f5b"
+    },
+    {
+      "id": "animation-5679c45f-c527-42e2-a962-dcb4ea203b9b-13",
+      "loop": false,
+      "name": "Jump",
+      "path": "res://art/rigged/arena_knight/rig.glb",
+      "assetId": "9cf0fc6f-8afe-4f45-8b9e-0f8980a1b550",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1789501295/summer_animations/animation_image-to-3d-6gx071-13_1789501294760_5w5ts3nl.glb",
+      "actionId": 13,
+      "description": "Jump animation for Arena Knight.",
+      "semanticRole": "jump",
+      "artifactFingerprint": "assetId:9cf0fc6f-8afe-4f45-8b9e-0f8980a1b550"
+    }
+  ],
+  "characterId": "5679c45f-c527-42e2-a962-dcb4ea203b9b",
+  "displayName": "Arena Knight",
+  "forwardAxis": "-Z",
+  "directoryName": "arena_knight_5679c45f",
+  "runtimeBundle": {
+    "clips": [
+      "Idle",
+      "Run",
+      "Jump"
+    ],
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1789501304/summer_3d/character_5679c45f-c527-42e2-a962-dcb4ea203b9b_runtime_1789501302899_3ms3mncg.glb",
+    "publicId": "summer_3d/character_5679c45f-c527-42e2-a962-dcb4ea203b9b_runtime_1789501302899_3ms3mncg.glb",
+    "validation": {
+      "ok": true,
+      "clips": [
+        {
+          "name": "Idle",
+          "channels": 72,
+          "duration": 2.367
+        },
+        {
+          "name": "Run",
+          "channels": 72,
+          "duration": 0.833
+        },
+        {
+          "name": "Jump",
+          "channels": 72,
+          "duration": 2.1
+        }
+      ],
+      "errors": [],
+      "sizeBytes": 10676752
+    },
+    "skeletonFingerprint": "1t4xj2a"
+  },
+  "rootYawRadians": 3.141592653589793,
+  "unriggedSource": {
+    "assetId": "5679c45f-c527-42e2-a962-dcb4ea203b9b",
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1789500994/summer_3d/3d_5679c45fc52742e2a962dcb4_1789500992240.glb"
+  },
+  "scaleMultiplier": 1,
+  "sourceForwardAxis": "+Z",
+  "groundOffsetMeters": 0,
+  "targetHeightMeters": 1.8,
+  "skeletonFingerprint": "1t4xj2a",
+  "packageRevision": "sha256:56cb482ed0cf0d1ef350b5fa6c64ea5372d1ea020d4c80b928cc19aee83d4682",
+  "normalization": {
+    "targetHeightMeters": 1.8,
+    "forwardAxis": "-Z"
+  }
+}

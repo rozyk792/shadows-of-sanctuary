@@ -1,0 +1,11 @@
+{
+  "job_id": "5203ca99-3704-44d7-8e3c-a61625e6e1ab",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "08e55974-0c82-44e3-983a-85599715b81a"
+  ],
+  "files": [
+    "res://art/props/ruined_wall/3d_08e559740c8244e3983a8559_1794551209835.glb"
+  ]
+}

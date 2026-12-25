@@ -1,0 +1,35 @@
+{
+  "sceneName": "Dungeon_01",
+  "quest": {
+    "title": "ZAPOMNIANA KRYPTA",
+    "objective": "Oczyść Zrujnowany Las",
+    "targetKills": 5
+  },
+  "environment": {
+    "fog": { "enabled": true, "color": "#0d131a", "density": 0.028 },
+    "directionalLight": {
+      "color": "#8ab4d8",
+      "intensity": 1.35,
+      "direction": [-0.4, -0.85, 0.35],
+      "shadows": true
+    }
+  },
+  "camera": {
+    "mode": "isometric_follow",
+    "offset": [0, 14.0, -11.0],
+    "pitchDegrees": 48,
+    "yawDegrees": 45,
+    "smoothSpeed": 8.0
+  },
+  "playerSpawn": {
+    "prefab": "Player_Warrior",
+    "position": [0, 0, 0]
+  },
+  "enemySpawns": [
+    { "enemyId": "enemy_skeleton_warrior", "position": [6, 0, 5] },
+    { "enemyId": "enemy_skeleton_warrior", "position": [8, 0, 3] },
+    { "enemyId": "enemy_skeleton_warrior", "position": [4, 0, 8] },
+    { "enemyId": "enemy_shadow_beast", "position": [-7, 0, 6] },
+    { "enemyId": "enemy_shadow_beast", "position": [10, 0, -5] }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "job_id": "04e06926-cc77-4c34-ae19-05397c96f0d5",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "3645a0dd-12a4-4d3e-b32e-645f23d55cd2"
+  ],
+  "files": [
+    "res://art/props/gothic_portal_arch/3d_3645a0dd12a44d3eb32e645f_1794612632862.glb"
+  ]
+}

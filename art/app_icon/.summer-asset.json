@@ -1,0 +1,11 @@
+{
+  "job_id": "7c9a44e2-11f8-4e4e-9968-8b1ee653412f",
+  "tool": "generateImage",
+  "remote_job_id": null,
+  "asset_ids": [
+    "4e64eb8d-a2ec-404f-819a-a6c6c6dc9fe3"
+  ],
+  "files": [
+    "res://art/app_icon/img-e698de1b-6d7a-4d30-a756-527616232ec7-1797310606909-0_1797310606909_7pj6xj76.webp"
+  ]
+}

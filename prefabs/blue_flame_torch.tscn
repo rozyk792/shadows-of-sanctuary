@@ -1,0 +1,102 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="PackedScene" path="res://art/props/dark_torch/3d_26a3949a168942dd9de1af5d_1787015358358.glb" id="1_torch_mesh"]
+[ext_resource type="Script" path="res://scripts/core/torch_flicker.gd" id="2_flicker"]
+[ext_resource type="Shader" path="res://shaders/soft_particle.gdshader" id="3_soft_shader"]
+
+[sub_resource type="CylinderShape3D" id="Shape_torch_col"]
+radius = 0.48
+height = 2.4
+
+[sub_resource type="StandardMaterial3D" id="Mat_flame_core"]
+transparency = 1
+blend_mode = 1
+shading_mode = 0
+albedo_color = Color(0.45, 0.9, 1, 0.9)
+
+[sub_resource type="SphereMesh" id="Mesh_flame_core"]
+radius = 0.16
+height = 0.42
+
+[sub_resource type="ParticleProcessMaterial" id="PMat_blue_fire"]
+emission_shape = 1
+emission_sphere_radius = 0.14
+direction = Vector3(0, 1, 0)
+spread = 16.0
+initial_velocity_min = 0.85
+initial_velocity_max = 1.75
+gravity = Vector3(0, 0.45, 0)
+scale_min = 0.55
+scale_max = 1.25
+color = Color(0.28, 0.8, 1, 0.85)
+
+[sub_resource type="ShaderMaterial" id="Mat_fire_particle"]
+render_priority = 0
+shader = ExtResource("3_soft_shader")
+shader_parameter/tint_color = Color(0.26, 0.78, 1, 0.82)
+shader_parameter/intensity = 2.4
+
+[sub_resource type="QuadMesh" id="Mesh_fire_particle"]
+material = SubResource("Mat_fire_particle")
+size = Vector2(0.55, 0.55)
+
+[sub_resource type="ParticleProcessMaterial" id="PMat_sparks"]
+emission_shape = 1
+emission_sphere_radius = 0.18
+direction = Vector3(0, 1, 0)
+spread = 36.0
+initial_velocity_min = 1.4
+initial_velocity_max = 2.8
+gravity = Vector3(0, -0.35, 0)
+scale_min = 0.45
+scale_max = 0.95
+color = Color(0.68, 0.95, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="Mat_spark_particle"]
+render_priority = 0
+shader = ExtResource("3_soft_shader")
+shader_parameter/tint_color = Color(0.7, 0.96, 1, 0.95)
+shader_parameter/intensity = 3.2
+
+[sub_resource type="QuadMesh" id="Mesh_spark_particle"]
+material = SubResource("Mat_spark_particle")
+size = Vector2(0.16, 0.16)
+
+[node name="BlueFlameTorch" type="Node3D"]
+script = ExtResource("2_flicker")
+
+[node name="TorchModel" parent="." instance=ExtResource("1_torch_mesh")]
+transform = Transform3D(1.85, 0, 0, 0, 1.85, 0, 0, 0, 1.85, 0, 0, 0)
+
+[node name="TorchCollider" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TorchCollider"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+shape = SubResource("Shape_torch_col")
+
+[node name="FlameCore" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.08, 0)
+mesh = SubResource("Mesh_flame_core")
+surface_material_override/0 = SubResource("Mat_flame_core")
+
+[node name="FireParticles" type="GPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.02, 0)
+amount = 24
+lifetime = 0.85
+process_material = SubResource("PMat_blue_fire")
+draw_pass_1 = SubResource("Mesh_fire_particle")
+
+[node name="SparkParticles" type="GPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.08, 0)
+amount = 14
+lifetime = 1.2
+process_material = SubResource("PMat_sparks")
+draw_pass_1 = SubResource("Mesh_spark_particle")
+
+[node name="FlameLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.35, 0)
+light_color = Color(0.24, 0.72, 1, 1)
+light_energy = 3.5
+shadow_enabled = false
+omni_range = 11.5
+omni_attenuation = 1.25

@@ -1,0 +1,124 @@
+{
+  "id": "character-67d189cc-ad06-4e84-9fb2-c109aaebe53f",
+  "rig": {
+    "path": "res://art/anims/humanoid_idle/rig.glb",
+    "assetId": "67d189cc-ad06-4e84-9fb2-c109aaebe53f",
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1794110610/summer_3d/character_67d189cc-ad06-4e84-9fb2-c109aaebe53f_runtime_1794110609217_988t5nak.glb",
+    "sourceFileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1794110598/summer_3d/rig_image-to-3d-v378ia-animation-batch_1794110597423_f0olix0g.glb",
+    "artifactFingerprint": "publicId:summer_3d/character_67d189cc-ad06-4e84-9fb2-c109aaebe53f_runtime_1794110609217_988t5nak.glb"
+  },
+  "status": "ready",
+  "version": 2,
+  "provider": {
+    "mode": "managed",
+    "name": "fal",
+    "rigTaskId": "01a1b950-566b-7351-9dad-94ffd34c459b"
+  },
+  "animations": [
+    {
+      "id": "animation-67d189cc-ad06-4e84-9fb2-c109aaebe53f-11",
+      "loop": true,
+      "name": "Idle",
+      "path": "res://art/anims/humanoid_idle/rig.glb",
+      "assetId": "102399a9-2aa3-4cb5-a662-e6725003ecf9",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1794110603/summer_animations/animation_image-to-3d-v378ia-11_1794110602255_b2mb6gzp.glb",
+      "actionId": 11,
+      "description": "Idle animation for Swordsman Hero.",
+      "semanticRole": "idle",
+      "artifactFingerprint": "assetId:102399a9-2aa3-4cb5-a662-e6725003ecf9"
+    },
+    {
+      "id": "animation-67d189cc-ad06-4e84-9fb2-c109aaebe53f-1",
+      "loop": true,
+      "name": "Walk",
+      "path": "res://art/anims/humanoid_idle/rig.glb",
+      "assetId": "7577db9e-5933-4e25-9b8a-4240b437d300",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1794110603/summer_animations/animation_image-to-3d-v378ia-1_1794110602229_myjpog1a.glb",
+      "actionId": 1,
+      "description": "Walk animation for Swordsman Hero.",
+      "semanticRole": "walk",
+      "artifactFingerprint": "assetId:7577db9e-5933-4e25-9b8a-4240b437d300"
+    },
+    {
+      "id": "animation-67d189cc-ad06-4e84-9fb2-c109aaebe53f-15",
+      "loop": true,
+      "name": "Run",
+      "path": "res://art/anims/humanoid_idle/rig.glb",
+      "assetId": "15341c29-390a-4db1-93e8-3de7c8ef766b",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1794110603/summer_animations/animation_image-to-3d-v378ia-15_1794110602511_0hyjxq2p.glb",
+      "actionId": 15,
+      "description": "Run animation for Swordsman Hero.",
+      "semanticRole": "run",
+      "artifactFingerprint": "assetId:15341c29-390a-4db1-93e8-3de7c8ef766b"
+    },
+    {
+      "id": "animation-67d189cc-ad06-4e84-9fb2-c109aaebe53f-4",
+      "loop": false,
+      "name": "Attack",
+      "path": "res://art/anims/humanoid_idle/rig.glb",
+      "assetId": "5d3c6f84-d41f-4b6c-bbac-c47dbae1362f",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1794110603/summer_animations/animation_image-to-3d-v378ia-4_1794110602453_4o4ybxn6.glb",
+      "actionId": 4,
+      "description": "Attack animation for Swordsman Hero.",
+      "semanticRole": "attack",
+      "artifactFingerprint": "assetId:5d3c6f84-d41f-4b6c-bbac-c47dbae1362f"
+    }
+  ],
+  "characterId": "67d189cc-ad06-4e84-9fb2-c109aaebe53f",
+  "displayName": "Swordsman Hero",
+  "forwardAxis": "-Z",
+  "directoryName": "swordsman_hero_67d189cc",
+  "runtimeBundle": {
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Attack"
+    ],
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1794110610/summer_3d/character_67d189cc-ad06-4e84-9fb2-c109aaebe53f_runtime_1794110609217_988t5nak.glb",
+    "publicId": "summer_3d/character_67d189cc-ad06-4e84-9fb2-c109aaebe53f_runtime_1794110609217_988t5nak.glb",
+    "validation": {
+      "ok": true,
+      "clips": [
+        {
+          "name": "Idle",
+          "channels": 66,
+          "duration": 1.9
+        },
+        {
+          "name": "Walk",
+          "channels": 66,
+          "duration": 1
+        },
+        {
+          "name": "Run",
+          "channels": 66,
+          "duration": 0.833
+        },
+        {
+          "name": "Attack",
+          "channels": 66,
+          "duration": 2.833
+        }
+      ],
+      "errors": [],
+      "sizeBytes": 13656052
+    },
+    "skeletonFingerprint": "ed7zbx"
+  },
+  "rootYawRadians": 3.141592653589793,
+  "unriggedSource": {
+    "assetId": "67d189cc-ad06-4e84-9fb2-c109aaebe53f",
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1794110348/summer_3d/3d_67d189ccad064e849fb2c109_1794110347164.glb"
+  },
+  "scaleMultiplier": 1,
+  "sourceForwardAxis": "+Z",
+  "groundOffsetMeters": 0,
+  "targetHeightMeters": 1.8,
+  "skeletonFingerprint": "ed7zbx",
+  "packageRevision": "sha256:a171fe4f708c70c45246e9a98113e74d62d73dae096ed83ce7b5179927ece29e",
+  "normalization": {
+    "targetHeightMeters": 1.8,
+    "forwardAxis": "-Z"
+  }
+}

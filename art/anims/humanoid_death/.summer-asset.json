@@ -1,0 +1,13 @@
+{
+  "job_id": "7592943c-b04f-41af-bfbf-350869c7d33d",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "46988181-d0d5-888f-a790-a1913edcc902"
+  ],
+  "files": [
+    "res://art/anims/humanoid_death/character.json",
+    "res://art/anims/humanoid_death/character.tscn",
+    "res://art/anims/humanoid_death/rig.glb"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "job_id": "11460df9-b94d-4af4-92d6-c8301fe5973e",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "0c11bdff-5c84-4bd6-aa7c-2fabec1eba8c"
+  ],
+  "files": [
+    "res://art/props/broken_pillar/3d_0c11bdff5c844bd6aa7c2fab_1788435317931.glb"
+  ]
+}

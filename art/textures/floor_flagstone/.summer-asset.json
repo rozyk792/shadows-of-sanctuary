@@ -1,0 +1,11 @@
+{
+  "job_id": "6215ea66-177f-4f3c-af79-756573636fd8",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "1268116e-973b-4373-a37f-ab857739f7f6"
+  ],
+  "files": [
+    "res://art/textures/floor_flagstone/img-e6f7ad26-60f6-493c-8ca6-17c17254766b-1791484866888-0_1791484866888_p4u48cbe.png"
+  ]
+}

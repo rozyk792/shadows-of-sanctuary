@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.sanctuary.ads">
+
+    <!-- Without targetSdk the merger implies legacy permissions
+         (WRITE_EXTERNAL_STORAGE, READ_PHONE_STATE) into the final APK. -->
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="36" />
+
+    <application>
+        <!-- Godot Android plugin v2 registration -->
+        <meta-data
+            android:name="org.godotengine.plugin.v2.StartIoAds"
+            android:value="com.sanctuary.ads.StartIoAdsPlugin" />
+    </application>
+
+</manifest>

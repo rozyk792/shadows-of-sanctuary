@@ -1,0 +1,13 @@
+{
+  "job_id": "f40ea408-ddac-4b22-99a6-07a34610eb7d",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "0ca01c0c-116f-84d5-86f2-6ebb86280e79"
+  ],
+  "files": [
+    "res://art/rigged/crypt_skeleton/character.json",
+    "res://art/rigged/crypt_skeleton/character.tscn",
+    "res://art/rigged/crypt_skeleton/rig.glb"
+  ]
+}

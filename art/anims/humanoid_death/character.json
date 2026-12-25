@@ -1,0 +1,124 @@
+{
+  "id": "character-89fe8b66-8932-465a-a416-2924af2e0549",
+  "rig": {
+    "path": "res://art/anims/humanoid_death/rig.glb",
+    "assetId": "89fe8b66-8932-465a-a416-2924af2e0549",
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1796199385/summer_3d/character_89fe8b66-8932-465a-a416-2924af2e0549_runtime_1796199384321_d93lkmtg.glb",
+    "sourceFileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1796199373/summer_3d/rig_image-to-3d-tp1w8l-animation-batch_1796199372198_21wj4vx7.glb",
+    "artifactFingerprint": "publicId:summer_3d/character_89fe8b66-8932-465a-a416-2924af2e0549_runtime_1796199384321_d93lkmtg.glb"
+  },
+  "status": "ready",
+  "version": 2,
+  "provider": {
+    "mode": "managed",
+    "name": "fal",
+    "rigTaskId": "01a235d1-a283-7077-818f-563e30096c99"
+  },
+  "animations": [
+    {
+      "id": "animation-89fe8b66-8932-465a-a416-2924af2e0549-11",
+      "loop": true,
+      "name": "Idle",
+      "path": "res://art/anims/humanoid_death/rig.glb",
+      "assetId": "9f04eb87-dfc6-4372-b8a4-7469b4be37c2",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1796199377/summer_animations/animation_image-to-3d-tp1w8l-11_1796199376239_wu5kx2rx.glb",
+      "actionId": 11,
+      "description": "Idle animation for Hero Etherien (rigged).",
+      "semanticRole": "idle",
+      "artifactFingerprint": "assetId:9f04eb87-dfc6-4372-b8a4-7469b4be37c2"
+    },
+    {
+      "id": "animation-89fe8b66-8932-465a-a416-2924af2e0549-30",
+      "loop": false,
+      "name": "Casual_Walk",
+      "path": "res://art/anims/humanoid_death/rig.glb",
+      "assetId": "0ce3f550-62d0-4f48-904a-08515b01d3f0",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1796199377/summer_animations/animation_image-to-3d-tp1w8l-30_1796199376010_d4lg9xrl.glb",
+      "actionId": 30,
+      "description": "Casual_Walk animation for Hero Etherien (rigged).",
+      "semanticRole": "custom",
+      "artifactFingerprint": "assetId:0ce3f550-62d0-4f48-904a-08515b01d3f0"
+    },
+    {
+      "id": "animation-89fe8b66-8932-465a-a416-2924af2e0549-129",
+      "loop": false,
+      "name": "mage_soell_cast",
+      "path": "res://art/anims/humanoid_death/rig.glb",
+      "assetId": "db9cb141-7783-4dee-a8a6-ae18ba90a332",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1796199377/summer_animations/animation_image-to-3d-tp1w8l-129_1796199376134_d21hdnzf.glb",
+      "actionId": 129,
+      "description": "mage_soell_cast animation for Hero Etherien (rigged).",
+      "semanticRole": "custom",
+      "artifactFingerprint": "assetId:db9cb141-7783-4dee-a8a6-ae18ba90a332"
+    },
+    {
+      "id": "animation-89fe8b66-8932-465a-a416-2924af2e0549-8",
+      "loop": false,
+      "name": "Dead",
+      "path": "res://art/anims/humanoid_death/rig.glb",
+      "assetId": "41dd05ba-53f7-4006-9398-b7913696bfad",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1796199377/summer_animations/animation_image-to-3d-tp1w8l-8_1796199376224_29yn0qbn.glb",
+      "actionId": 8,
+      "description": "Dead animation for Hero Etherien (rigged).",
+      "semanticRole": "custom",
+      "artifactFingerprint": "assetId:41dd05ba-53f7-4006-9398-b7913696bfad"
+    }
+  ],
+  "characterId": "89fe8b66-8932-465a-a416-2924af2e0549",
+  "displayName": "Hero Etherien (rigged)",
+  "forwardAxis": "-Z",
+  "directoryName": "hero_etherien_rigged_89fe8b66",
+  "runtimeBundle": {
+    "clips": [
+      "Idle",
+      "Casual_Walk",
+      "mage_soell_cast",
+      "Dead"
+    ],
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1796199385/summer_3d/character_89fe8b66-8932-465a-a416-2924af2e0549_runtime_1796199384321_d93lkmtg.glb",
+    "publicId": "summer_3d/character_89fe8b66-8932-465a-a416-2924af2e0549_runtime_1796199384321_d93lkmtg.glb",
+    "validation": {
+      "ok": true,
+      "clips": [
+        {
+          "name": "Idle",
+          "channels": 66,
+          "duration": 1.9
+        },
+        {
+          "name": "Casual_Walk",
+          "channels": 66,
+          "duration": 4.2
+        },
+        {
+          "name": "mage_soell_cast",
+          "channels": 66,
+          "duration": 2.3
+        },
+        {
+          "name": "Dead",
+          "channels": 66,
+          "duration": 3
+        }
+      ],
+      "errors": [],
+      "sizeBytes": 12248312
+    },
+    "skeletonFingerprint": "8slg5c"
+  },
+  "rootYawRadians": 3.141592653589793,
+  "unriggedSource": {
+    "assetId": "89fe8b66-8932-465a-a416-2924af2e0549",
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1796199213/summer_3d/3d_89fe8b668932465aa4162924_1796199211827.glb"
+  },
+  "scaleMultiplier": 1,
+  "sourceForwardAxis": "+Z",
+  "groundOffsetMeters": 0,
+  "targetHeightMeters": 1.8,
+  "skeletonFingerprint": "8slg5c",
+  "packageRevision": "sha256:7f1dd38aabe09df43535477f5aaaa2165155bf28bb9c18a8ab0fc4e53e532e43",
+  "normalization": {
+    "targetHeightMeters": 1.8,
+    "forwardAxis": "-Z"
+  }
+}

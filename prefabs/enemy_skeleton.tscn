@@ -1,0 +1,62 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_ai.gd" id="1_enemy_script"]
+[ext_resource type="PackedScene" path="res://art/rigged/crypt_skeleton/rig.glb" id="2_skeleton_rig"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_skel"]
+radius = 0.48
+height = 1.85
+
+[sub_resource type="StandardMaterial3D" id="Mat_hp_bg"]
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.06, 0.07, 0.09, 0.9)
+
+[sub_resource type="StandardMaterial3D" id="Mat_hp_fill"]
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0.9, 0.16, 0.14, 1)
+
+[sub_resource type="QuadMesh" id="Mesh_hp_bg"]
+size = Vector2(1.42, 0.16)
+
+[sub_resource type="QuadMesh" id="Mesh_hp_fill"]
+size = Vector2(1.36, 0.1)
+
+[node name="Enemy_Skeleton" type="CharacterBody3D"]
+script = ExtResource("1_enemy_script")
+enemy_id = "enemy_skeleton_warrior"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0)
+shape = SubResource("CapsuleShape3D_skel")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="SkeletonRig" parent="VisualRoot" instance=ExtResource("2_skeleton_rig")]
+transform = Transform3D(1.08, 0, 0, 0, 1.08, 0, 0, 0, 1.08, 0, 0, 0)
+
+[node name="SoulLight" type="OmniLight3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, 0.25)
+light_color = Color(0.32, 0.78, 1, 1)
+light_energy = 1.35
+omni_range = 3.6
+
+[node name="HealthBarRoot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.28, 0)
+
+[node name="BarBg" type="MeshInstance3D" parent="HealthBarRoot"]
+mesh = SubResource("Mesh_hp_bg")
+surface_material_override/0 = SubResource("Mat_hp_bg")
+
+[node name="BarFill" type="MeshInstance3D" parent="HealthBarRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.015)
+mesh = SubResource("Mesh_hp_fill")
+surface_material_override/0 = SubResource("Mat_hp_fill")
+
+[node name="NameLabel" type="Label3D" parent="HealthBarRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0)
+billboard = 1
+text = "Szkielet Wojownik"
+font_size = 28
+outline_size = 6

@@ -1,0 +1,15 @@
+{
+  "job_id": "4cdac83d-9c73-468e-a66f-c5f2db219740",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "70271f65-347d-88da-ac0c-6c80d02a4c67",
+    "260c0c96-a0bb-8bf5-b25b-f51745b27cbd",
+    "cea471b8-1e40-8066-885a-e722d049c972"
+  ],
+  "files": [
+    "res://art/rigged/shadow_wolf/rig.glb",
+    "res://art/rigged/shadow_wolf/run.glb",
+    "res://art/rigged/shadow_wolf/walk.glb"
+  ]
+}

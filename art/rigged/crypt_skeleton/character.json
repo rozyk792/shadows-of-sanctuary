@@ -1,0 +1,106 @@
+{
+  "id": "character-53a3d179-b1f3-4f1a-af76-0a5c051fb7f1",
+  "rig": {
+    "path": "res://art/rigged/crypt_skeleton/rig.glb",
+    "assetId": "53a3d179-b1f3-4f1a-af76-0a5c051fb7f1",
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1795575313/summer_3d/character_53a3d179-b1f3-4f1a-af76-0a5c051fb7f1_runtime_1795575312525_o00tyljz.glb",
+    "sourceFileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1795575303/summer_3d/rig_image-to-3d-5xoukn-animation-batch_1795575302305_7b65ai2j.glb",
+    "artifactFingerprint": "publicId:summer_3d/character_53a3d179-b1f3-4f1a-af76-0a5c051fb7f1_runtime_1795575312525_o00tyljz.glb"
+  },
+  "status": "ready",
+  "version": 2,
+  "provider": {
+    "mode": "managed",
+    "name": "fal",
+    "rigTaskId": "01a2109f-8653-70ec-8986-19d8ec067efb"
+  },
+  "animations": [
+    {
+      "id": "animation-53a3d179-b1f3-4f1a-af76-0a5c051fb7f1-11",
+      "loop": true,
+      "name": "Idle",
+      "path": "res://art/rigged/crypt_skeleton/rig.glb",
+      "assetId": "760cf6f2-6e07-4557-a5cb-4981add779cf",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1795575308/summer_animations/animation_image-to-3d-5xoukn-11_1795575306945_9jkl196n.glb",
+      "actionId": 11,
+      "description": "Idle animation for Emberrift Crypt Skeleton.",
+      "semanticRole": "idle",
+      "artifactFingerprint": "assetId:760cf6f2-6e07-4557-a5cb-4981add779cf"
+    },
+    {
+      "id": "animation-53a3d179-b1f3-4f1a-af76-0a5c051fb7f1-1",
+      "loop": true,
+      "name": "Walk",
+      "path": "res://art/rigged/crypt_skeleton/rig.glb",
+      "assetId": "4bcc98be-c9d3-48e7-a4ea-7e0305498cc0",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1795575307/summer_animations/animation_image-to-3d-5xoukn-1_1795575306839_59v4w2ru.glb",
+      "actionId": 1,
+      "description": "Walk animation for Emberrift Crypt Skeleton.",
+      "semanticRole": "walk",
+      "artifactFingerprint": "assetId:4bcc98be-c9d3-48e7-a4ea-7e0305498cc0"
+    },
+    {
+      "id": "animation-53a3d179-b1f3-4f1a-af76-0a5c051fb7f1-15",
+      "loop": true,
+      "name": "Run",
+      "path": "res://art/rigged/crypt_skeleton/rig.glb",
+      "assetId": "5bc96761-711a-4872-8613-dba782574036",
+      "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1795575307/summer_animations/animation_image-to-3d-5xoukn-15_1795575306682_a3il5nnn.glb",
+      "actionId": 15,
+      "description": "Run animation for Emberrift Crypt Skeleton.",
+      "semanticRole": "run",
+      "artifactFingerprint": "assetId:5bc96761-711a-4872-8613-dba782574036"
+    }
+  ],
+  "characterId": "53a3d179-b1f3-4f1a-af76-0a5c051fb7f1",
+  "displayName": "Emberrift Crypt Skeleton",
+  "forwardAxis": "-Z",
+  "directoryName": "emberrift_crypt_skeleton_53a3d179",
+  "runtimeBundle": {
+    "clips": [
+      "Idle",
+      "Walk",
+      "Run"
+    ],
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1795575313/summer_3d/character_53a3d179-b1f3-4f1a-af76-0a5c051fb7f1_runtime_1795575312525_o00tyljz.glb",
+    "publicId": "summer_3d/character_53a3d179-b1f3-4f1a-af76-0a5c051fb7f1_runtime_1795575312525_o00tyljz.glb",
+    "validation": {
+      "ok": true,
+      "clips": [
+        {
+          "name": "Idle",
+          "channels": 66,
+          "duration": 1.9
+        },
+        {
+          "name": "Walk",
+          "channels": 66,
+          "duration": 1
+        },
+        {
+          "name": "Run",
+          "channels": 66,
+          "duration": 0.833
+        }
+      ],
+      "errors": [],
+      "sizeBytes": 17044492
+    },
+    "skeletonFingerprint": "18awwvi"
+  },
+  "rootYawRadians": 3.141592653589793,
+  "unriggedSource": {
+    "assetId": "53a3d179-b1f3-4f1a-af76-0a5c051fb7f1",
+    "fileUrl": "https://res.cloudinary.com/dol86wsz1/raw/upload/v1795575136/summer_3d/3d_53a3d179b1f34f1aaf760a5c_1795575134943.glb"
+  },
+  "scaleMultiplier": 1,
+  "sourceForwardAxis": "+Z",
+  "groundOffsetMeters": 0,
+  "targetHeightMeters": 1.8,
+  "skeletonFingerprint": "18awwvi",
+  "packageRevision": "sha256:df90ef857243b993874e4ee8ac9dcfed1a8be5f72cf6bdc995858a9f64140419",
+  "normalization": {
+    "targetHeightMeters": 1.8,
+    "forwardAxis": "-Z"
+  }
+}

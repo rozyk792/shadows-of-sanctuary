@@ -1,0 +1,11 @@
+{
+  "job_id": "91b171d8-9a1f-4817-911c-aa27c6ba301d",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "79d4a6ca-5378-4b3e-97e5-8cb5728e5e96"
+  ],
+  "files": [
+    "res://art/textures/floor_cobble/img-a559dc12-b1e4-4fea-a63d-9d420fca8422-1789128506823-0_1789128506823_3nclicha.png"
+  ]
+}

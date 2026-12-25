@@ -1,0 +1,35 @@
+{
+  "sceneName": "MainMenu",
+  "title": "SHADOWS OF SANCTUARY",
+  "environment": {
+    "skybox": "dark_storm_overcast",
+    "fog": { "enabled": true, "color": "#11171f", "density": 0.035 },
+    "ambientLight": "#263345"
+  },
+  "camera": {
+    "position": [0, 2.3, -6.5],
+    "lookAt": [0, 1.5, 0],
+    "fov": 45
+  },
+  "entities": [
+    {
+      "name": "Hero_Preview_Model",
+      "prefab": "Player_Warrior",
+      "position": [-1.2, 0, -1.5],
+      "rotation": [0, 25, 0]
+    },
+    {
+      "name": "Sanctuary_Portal",
+      "type": "VFX_Portal_Blue",
+      "position": [2.2, 0, 2.0],
+      "lightColor": "#33aaff",
+      "lightIntensity": 4.5
+    }
+  ],
+  "uiButtons": [
+    { "id": "btn_characters", "label": "POSTACIE", "action": "OPEN_CHARACTER_SELECT" },
+    { "id": "btn_inventory", "label": "EKWIPUNEK", "action": "OPEN_INVENTORY" },
+    { "id": "btn_play", "label": "GRAJ", "action": "LOAD_SCENE:Dungeon_01", "primary": true },
+    { "id": "btn_shop", "label": "SKLEP", "action": "OPEN_SHOP" }
+  ]
+}

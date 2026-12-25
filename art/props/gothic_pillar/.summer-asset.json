@@ -1,0 +1,11 @@
+{
+  "job_id": "229708ca-c2f4-4469-b3ab-6e30800f6dc9",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "5d5ecabf-f429-4a86-b572-5a6a739173bd"
+  ],
+  "files": [
+    "res://art/props/gothic_pillar/3d_5d5ecabff4294a86b5725a6a_1784278597840.glb"
+  ]
+}

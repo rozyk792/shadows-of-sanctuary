@@ -1,0 +1,13 @@
+{
+  "job_id": "0bfefd3a-bf58-4f2e-9a54-15f80bfdd641",
+  "tool": "importAsset",
+  "remote_job_id": null,
+  "asset_ids": [
+    "1f928b8d-4b0b-8436-b5c4-aef372f12538"
+  ],
+  "files": [
+    "res://art/rigged/arena_knight/character.json",
+    "res://art/rigged/arena_knight/character.tscn",
+    "res://art/rigged/arena_knight/rig.glb"
+  ]
+}
